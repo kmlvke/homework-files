@@ -6,11 +6,6 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 import java.util.Comparator;
 
-// код можно менять только в особо отмеченном месте этого файла,
-// так же возможно вам понадобится добавить что-то в 
-// блок import и поменять имя пакета
-// в остальных местах этого файла код менять не разрешается.
-
 final class Cat {
     private static final Random r = new Random();
     private static final List<String> names = List.of("Peach", "Ginger", "Toby", "Seth", "Tibbles", "Tabby", "Poppy",
@@ -28,8 +23,6 @@ final class Cat {
     }
 
     public static final List<Cat> makeCats(int amount) {
-        // это называется конвейерная обработка.
-        // будем проходить на одном из занятий
         return Stream.generate(Cat::new)
                 .limit(amount)
                 .collect(Collectors.toList());

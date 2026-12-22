@@ -4,12 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-// код можно менять только в особо отмеченных местах этого файла.
-// то есть там, где написаны три знака вопроса "???"
-// так же возможно вам понадобится добавить что-то в 
-// блок import и поменять имя пакета
-// в остальных местах этого файла код менять не разрешается.
-
 public final class ActiveCat {
     private static final Random r = new Random();
     private static final List<String> names = List.of("Peach", "Ginger", "Toby", "Seth", "Tibbles", "Tabby", "Poppy",
@@ -49,5 +43,4 @@ public final class ActiveCat {
     public static String eat() {
         return "Я кушаю!";
     }
-    /*****/
 }
