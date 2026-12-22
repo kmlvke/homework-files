@@ -16,9 +16,9 @@ public final class ActiveCat {
             "Millie", "Daisy", "Jasper", "Misty", "Minka");
     private final String name;
 
-    private final String action;
+    private final Action action;
 
-    public ActiveCat(String action) {
+    public ActiveCat(Action action) {
         name = names.get(r.nextInt(names.size()));
         this.action = action;
     }
@@ -31,8 +31,12 @@ public final class ActiveCat {
         System.out.printf("Я %s. %s%n", name, action.perform());
     }
 
-        /*****/
-        // Действия доступные для котов
+
+    @FunctionalInterface
+    public interface Action {
+        String perform();
+    }
+
 
     public static String jump() {
         return "Я прыгаю!";
